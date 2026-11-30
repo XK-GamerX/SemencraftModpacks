@@ -5,4 +5,4 @@ Copia el contenido de la carpeta mods dentro de la carpeta mods del servidor.
 
 Esta selección contiene el contenido, las librerías y las optimizaciones que se ejecutan en el servidor. Los mods exclusivos de interfaz, renderizado, sonidos y menús se mantienen fuera.
 
-Cantidad de JARs: 50
+Cantidad de JARs: 58
